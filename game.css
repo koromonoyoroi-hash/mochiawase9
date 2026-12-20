@@ -146,7 +146,7 @@
 
 @media(max-width:1100px){.facility-card,.facility-card:not(.selected){width:100%;max-width:100%;min-width:0;flex:0 0 100%;align-self:stretch}}
 
-@media(max-width:1100px){#menu-dialog{width:min(460px,calc(100vw - 24px));max-width:460px;padding:16px}.menu-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.menu-actions>button{width:100%;min-width:0;white-space:nowrap}.menu-actions>button:last-child{grid-column:1/-1}}
+@media(max-width:1100px){#menu-dialog{width:min(460px,calc(100vw - 24px));max-width:460px;padding:16px}.menu-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.menu-actions>button{width:100%;min-width:0;white-space:nowrap}.menu-actions>button:last-child{grid-column:auto}}
 
 #menu-dialog .menu-actions{margin-top:14px}
 
@@ -161,3 +161,16 @@
 #clear-screen .clear-history-table th:first-child{width:84px;min-width:84px;max-width:84px}#clear-screen .clear-history-table th:not(:first-child),#clear-screen .clear-history-table td:not(:first-child){width:auto}
 
 
+/* Picker screen header and achievement controls */
+body:has(#pick-screen:not([hidden])) .top-stats{display:none}
+#pick-screen .picker-subrow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;margin-bottom:16px}
+#pick-screen .picker-subrow>p{grid-column:auto;justify-self:auto}
+#pick-screen .picker-subrow .achievement-tools{grid-column:auto;justify-self:auto;margin:0}
+#pick-screen #reset-achievements{display:block;margin:18px auto 0}
+@media(max-width:700px){
+  body{padding:0;background:#fffaf0;background-image:none}
+  .game-shell{width:100%;max-width:none;min-height:100vh;margin:0;padding:14px 12px;border:0;border-radius:0;outline:0;background:#fffaf0;background-image:radial-gradient(ellipse at 12px 13px,#e9dcb54f 0 2px,transparent 3px);background-size:48px 48px;box-shadow:none}
+}
+.pack-card-info>strong{white-space:pre-line}
+@media(max-width:700px){#pick-screen .pick-card{padding-top:10px}}
+.pack-title-row>h2,.facility-panel>.section-heading h2,.bonus-history-heading>h2{padding-left:6px}
