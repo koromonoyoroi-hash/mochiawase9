@@ -1,94 +1,11 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>もち合わせ【同人作品】</title>
-<link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<meta http-equiv="refresh" content="0;url=./game.html">
+<title>もち合わせ9 【同人作品】</title>
+<script>location.replace(new URL("game.html", location.href).href);</script>
 </head>
-<body>
-<main class="shell">
-  <header class="hero">
-    <h1><span class="title-main">もち合わせ</span><span class="title-tag">【同人作品】</span></h1>
-    <p class="lead">遊び方は無限大</p>
-  </header>
-  <section class="controls" aria-label="召喚設定">
-    <div class="control-label">
-      <span class="count-label">召喚人数 <span>1〜9人</span></span>
-      <div class="control-meta">
-        <label class="duplicate-setting">
-          <span class="duplicate-title">使徒の被り</span>
-          <span class="switch-state">OFF</span>
-          <input id="duplicates-toggle" type="checkbox" role="switch" aria-label="使徒の被り">
-          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
-          <span class="switch-state">ON</span>
-        </label>
-      </div>
-    </div>
-    <div id="counts" class="counts" role="group" aria-label="召喚人数"></div>
-    <button id="summon" class="summon" disabled>✦ 使徒を召喚する</button>
-    <div class="utility-actions">
-
-      <button id="result-back" class="result-back" type="button" disabled>1回戻す</button>
-      <button id="history-open" class="history-open" type="button">履歴</button>
-      <a id="share-twitter" class="share-x share-twitter" target="_blank" rel="noopener noreferrer" aria-label="Twitter（現X）投稿" href="#" aria-disabled="true" tabindex="-1">Twitter（現X）投稿</a>
-
-    </div>
-    <p id="status" class="status" role="status" hidden><span id="status-message"></span></p>
-  </section>
-  <section id="results" class="results" aria-live="polite" aria-label="召喚結果" hidden>
-    <div id="cards" class="cards"></div>
-    <div id="matches" class="matches"></div>
-  </section>
-  <section class="sort-mode" aria-label="召喚結果の並べ替え">
-    <h2>ソート</h2>
-    <div class="sort-options" role="radiogroup" aria-label="ソート順">
-      <label><input type="radio" name="sort-mode" value="default" checked><span>デフォルト</span></label>
-      <label><input type="radio" name="sort-mode" value="column"><span>列順</span></label>
-      <label><input type="radio" name="sort-mode" value="personality"><span>性格</span></label>
-      <label><input type="radio" name="sort-mode" value="race"><span>種族</span></label>
-    </div>
-  </section>
-  <section class="cheat-mode" aria-label="チートモード">
-    <h2>チートモード</h2>
-    <div class="cheat-options" role="radiogroup" aria-label="チートモード">
-      <label><input type="radio" name="cheat-mode" value="unused" checked><span>不使用</span></label>
-      <label><input type="radio" name="cheat-mode" value="front"><span>前列のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="middle"><span>中列のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="back"><span>後列のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="max-three"><span>各列3人まで</span></label>
-      <span class="cheat-row-break" aria-hidden="true"></span>
-      <label><input type="radio" name="cheat-mode" value="mad"><span>狂気のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="calm"><span>冷静のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="pure"><span>純粋のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="active"><span>活発のみ</span></label>
-      <label><input type="radio" name="cheat-mode" value="melancholy"><span>憂鬱のみ</span></label>
-    </div>
-  </section>
-  <dialog id="history-dialog" aria-labelledby="history-title">
-    <div class="history-header">
-      <h2 id="history-title">召喚履歴</h2>
-      <button id="history-close" class="history-close" type="button" aria-label="履歴を閉じる">閉じる</button>
-    </div>
-    <p class="history-help">最新100回まで保存されます。選ぶと召喚結果を表示します。</p>
-    <p id="history-empty" class="history-empty">まだ召喚履歴はありません。</p>
-    <ol id="history-list" class="history-list"></ol>
-  </dialog>
-  <footer class="site-footer"><span class="version-tag">ver1.1.1</span><span class="latest-apostle footer-latest">最終追加使徒　オパール</span><span class="footer-row-break" aria-hidden="true"></span><span>制作者：<a href="https://x.com/koromonoyoroi" target="_blank" rel="noopener noreferrer">コロモノヨロイ</a></span><span aria-hidden="true">｜</span><a href="https://sites.google.com/view/koromonoyoroi/%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer">他のおもちゃ</a></footer>
-</main>
-</body>
+<body><p><a href="./game.html">ゲームを開く</a></p></body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
