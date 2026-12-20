@@ -183,9 +183,10 @@ body:has(#pick-screen:not([hidden])) .top-stats{display:none}
 }
 @media(max-width:700px){.pack-card{padding-top:14px}}
 @media(max-width:700px){.pack-card .pack-attributes .matched-attribute{height:26px;min-height:26px;padding:1px 6px;line-height:1.15}}
-@media(orientation:portrait),(max-width:700px){.pack-card .pack-attributes{flex-direction:column;align-items:center;justify-content:flex-start;gap:4px}.pack-card .personality-group{flex-direction:column;align-items:center;gap:4px}.pack-card .pack-attributes>span,.pack-card .personality-group>span{white-space:nowrap}}
+@media(max-width:1100px){.pack-card .pack-attributes{flex-direction:column;align-items:center;justify-content:flex-start;gap:4px}.pack-card .personality-group{flex-direction:column;align-items:center;gap:4px}.pack-card .pack-attributes>span,.pack-card .personality-group>span{white-space:nowrap}}
 @media(orientation:portrait),(max-width:700px){.pack-card{height:208px;min-height:208px}}
 @media(orientation:portrait) and (min-width:521px) and (max-width:1100px){.pack-card{height:232px;min-height:232px;justify-content:flex-start;padding:12px 8px 8px}}
 @media(max-width:700px){.pack-panel .section-heading>.pack-reward{gap:0}.pack-panel .section-heading>.pack-reward .bonus-item{box-sizing:border-box;flex:0 0 100px;width:100px;min-width:100px;height:52px;align-items:center;justify-content:center;text-align:center}.pack-panel .section-heading>.pack-reward .bonus-total{padding-left:0;border-left:1px solid #dfcfad}}
 .footer-author-break{display:none}
 @media(max-width:700px){.footer-author-break{display:block;flex-basis:100%;height:0}}
+.bonus-history-list li.rare-bonus-row .bonus-history-detail{color:#c33f35;font-weight:800}
